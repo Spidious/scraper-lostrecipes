@@ -1,6 +1,6 @@
-## Scraper // lostrecipes
+## Scraper // lostdishes
 
-This was just a way for me to have some recipes from lostrecipes.com saved locally for my own use. 
+This was just a way for me to have some recipes from lostdishes.com saved locally for my own use. 
 
 As it is currently configured you are able to run this script with no aditional packages on any system (with python).
 
